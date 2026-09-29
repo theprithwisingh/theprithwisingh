@@ -1,185 +1,87 @@
 <div align="center">
 
-# Hi 👋 I'm Prithwi
+# Hi, I'm Prithwi 👋
+
+### AI Full-Stack Engineer · Open-Source Contributor · Builder of Production Systems
+
+I build scalable software and explore the intersection of **AI, distributed systems, and cloud technologies**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/theprithwisingh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prithwi-singh-8817811ab/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/theprithwisingh)
+[![Medium](https://img.shields.io/badge/Medium-Read_my_articles-12100E?style=for-the-badge&logo=medium)](https://medium.com/@prithwisingh77)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theprithwisingh@gmail.com)
+
+[![Followers](https://img.shields.io/github/followers/theprithwisingh?label=Followers&style=flat-square&logo=github)](https://github.com/theprithwisingh?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=theprithwisingh&label=Profile%20views&color=0e75b6&style=flat-square)
+
+</div>
+
+---
+
+## About me
+
+- 🤖 AI full-stack engineer building scalable SaaS products
+- 🌱 Always learning and experimenting with new tools and ideas
+- 🤝 Open-source contributor who enjoys building with others
+- 💡 Interested in AI, distributed systems, and cloud engineering
+
+## Selected projects
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&lines=AI+Full+Stack+Engineer+•+Open+Source+Contributor+•+Building+Production+Systems" />
-</p>
-<p align="center">
-  <a href="https://xyz.com">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-0A66C2?style=for-the-badge" />
+  <a href="https://github.com/theprithwisingh/project-ctx-engine">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=project-ctx-engine&theme=github_dark&hide_border=true" alt="Project Context Engine repository card" />
   </a>
-
-  <a href="https://github.com/theprithwisingh">
-    <img src="https://img.shields.io/badge/GitHub-theprithwisingh-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/theprithwisingh/excalidraw-app">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=excalidraw-app&theme=github_dark&hide_border=true" alt="Excalidraw app repository card" />
   </a>
-
-  <a href="https://x.com/theprithwisingh">
-    <img src="https://img.shields.io/badge/X-@theprithwisingh-000000?style=for-the-badge&logo=x" />
+  <a href="https://github.com/theprithwisingh/canvas-app">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=canvas-app&theme=github_dark&hide_border=true" alt="Canvas app repository card" />
   </a>
-
-  <a href="https://instagram.com/theprithwisingh">
-    <img src="https://img.shields.io/badge/Instagram-@theprithwisingh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://github.com/theprithwisingh/chat-app">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=chat-app&theme=github_dark&hide_border=true" alt="Chat app repository card" />
   </a>
-
-  <a href="https://medium.com/@prithwisingh77">
-    <img src="https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/prithwi-singh-8817811ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-Prithwi_Singh-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-
-  <a href="mailto:theprithwisingh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
 </p>
 
-<br>
+## Tech stack
+
+**Languages**
+
+![TypeScript, JavaScript, Python, Java, Rust, C++](https://skillicons.dev/icons?i=ts,js,python,java,rust,cpp)
+
+**Frontend**
+
+![React, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=react,nextjs,tailwind)
+
+**Backend and data**
+
+![Node.js, Express, PostgreSQL, Prisma, Redis](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis)
+
+**Cloud and tools**
+
+![Docker, Kubernetes, AWS, GitHub Actions, Linux](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,linux)
+
+**AI and machine learning**
+
+![PyTorch, TensorFlow](https://skillicons.dev/icons?i=pytorch,tensorflow)
+
+## GitHub activity
 
 <div align="center">
 
-<a href="https://github.com/theprithwisingh?tab=followers">
-<img alt="GitHub followers"
-src="https://img.shields.io/github/followers/theprithwisingh?style=for-the-badge&logo=github&label=Followers&color=181717"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=theprithwisingh&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Prithwi's GitHub statistics" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=theprithwisingh&theme=github-dark&hide_border=true" alt="Prithwi's contribution streak" />
 
-<a href="https://github.com/theprithwisingh">
-<img alt="Profile Views"
-src="https://komarev.com/ghpvc/?username=theprithwisingh&style=for-the-badge&label=Profile+Views&color=0e75b6"/>
-</a>
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theprithwisingh&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
 
 </div>
 
 ---
 
-# 🚀 About Me
+<div align="center">
 
-- AI Full Stack Engineer
-- Building scalable SaaS products
-- Open Source Contributor
-- Interested in AI, Distributed Systems & Cloud
-- Learning something every day
+### Thanks for stopping by!
 
----
+Feel free to explore my repositories or [get in touch](mailto:theprithwisingh@gmail.com).
 
-# 🚀 Featured Projects
-
-<!--START_SECTION:projects-->
-<p align="center">
-
-  <a href="https://github.com/theprithwisingh/theprithwisingh">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=theprithwisingh&theme=github_dark&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/theprithwisingh/prithwisingh-portfolio">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=prithwisingh-portfolio&theme=github_dark&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/theprithwisingh/project-ctx-engine">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=project-ctx-engine&theme=github_dark&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/theprithwisingh/excalidraw-app">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=excalidraw-app&theme=github_dark&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/theprithwisingh/canvas-app">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=canvas-app&theme=github_dark&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/theprithwisingh/chat-app">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=theprithwisingh&repo=chat-app&theme=github_dark&hide_border=true" />
-  </a>
-</p>
-<!--END_SECTION:projects-->
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact"/>
-
-</p>
-
----
-
-# 🏆 Achievements
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark&margin-w=15&no-frame=true"/>
-
-</p>
-
----
-
-# 📅 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# 🛠 Tech Stack
-
-### Languages
-
-![](https://skillicons.dev/icons?i=ts,js,python,java,rust,cpp)
-
-### Frontend
-
-![](https://skillicons.dev/icons?i=react,nextjs,tailwind)
-
-### Backend
-
-![](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis)
-
-### DevOps
-
-![](https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,linux)
-
-### AI
-
-![](https://skillicons.dev/icons?i=pytorch,tensorflow)
-
----
-
-# 📫 Connect
-
-Portfolio
-
-LinkedIn
-
-Twitter
-
-Email
+</div>
