@@ -29,7 +29,7 @@ and add AI features and API integrations to existing products.
 | Project | What it is | Stack |
 |---|---|---|
 | [**Keepr**](https://github.com/theprithwisingh/Notion-clone) · [live demo](https://keepr-notion-workspace-clone.vercel.app) | Team workspace SaaS: nested pages, block editor, search, sharing | Next.js 16, PostgreSQL, Prisma, Google OAuth |
-| [**CampusPass**](https://github.com/theprithwisingh/college-events-ticket-booking-system) | College event ticketing MVP: booking, passes, gate check-in, CSV exports | Next.js 16, Supabase, row-level security |
+| [**CampusPass**](https://github.com/theprithwisingh/college-events-ticket-booking-system) · [live demo](https://campuspass-taupe.vercel.app) | College event ticketing MVP: booking, passes, gate check-in, CSV exports | Next.js 16, Supabase, row-level security |
 | [**ctx**](https://github.com/theprithwisingh/project-ctx-engine) · [npm](https://www.npmjs.com/package/@theprithwisingh/ctx) | CLI that maps a codebase for AI coding agents and shows what a change will break | TypeScript, Babel AST, Vitest |
 
 ## Tech I work with
